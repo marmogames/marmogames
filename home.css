@@ -1,0 +1,91 @@
+@font-face {
+  font-family: "Barlow Condensed";
+  src: url("fonts/BarlowCondensed-Bold.woff") format("woff");
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root {
+  --green: #1d4a2e;
+  --cream: #f1ead0;
+  --teal: #5bb8b4;
+  --teal-dark: #2f8f8c;
+  --red: #d92b26;
+  --ink: #23303a;
+  --muted: #5d6b76;
+}
+
+* { box-sizing: border-box; }
+
+body.home {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.home a { color: var(--teal-dark); }
+
+.wrap { max-width: 980px; margin: 0 auto; padding: 0 22px; }
+
+/* Estúdio */
+.studio { padding: 56px 0 40px; text-align: center; }
+.studio .logo { width: min(440px, 86vw); height: auto; display: block; margin: 0 auto; }
+.studio .tagline {
+  font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
+  font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase;
+  color: var(--green); font-size: 1.35em; margin: 24px 0 0;
+}
+.studio .tagline span { display: block; font-size: 0.72em; opacity: 0.7; }
+
+/* Jogo */
+.game { background: var(--teal); padding: 48px 0 56px; color: #fff; }
+.banner {
+  display: block; width: 100%; height: auto; border-radius: 22px;
+  box-shadow: 0 14px 40px rgba(16, 60, 58, 0.35);
+}
+.game-head { display: flex; align-items: center; gap: 18px; margin: 34px 0 10px; }
+.game-head img { width: 76px; height: 76px; border-radius: 18px; box-shadow: 0 6px 16px rgba(0,0,0,0.2); }
+.game h2 {
+  font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
+  font-size: 2.3em; line-height: 1.05; margin: 0; letter-spacing: 0.01em;
+}
+.game h2 small { display: block; font-size: 0.42em; letter-spacing: 0.06em; text-transform: uppercase; opacity: 0.85; }
+.game .lead { font-size: 1.15em; margin: 14px 0 4px; }
+.game .lead-en { margin: 0 0 22px; opacity: 0.88; }
+
+.facts { list-style: none; padding: 0; margin: 0 0 30px; display: flex; flex-wrap: wrap; gap: 10px; }
+.facts li {
+  background: rgba(255,255,255,0.18); border: 1px solid rgba(255,255,255,0.35);
+  border-radius: 999px; padding: 6px 14px; font-size: 0.95em;
+}
+
+.shots {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 0 0 34px;
+}
+.shots img {
+  width: 100%; height: auto; display: block; border-radius: 16px;
+  border: 4px solid rgba(255,255,255,0.85); box-shadow: 0 8px 22px rgba(16,60,58,0.3);
+}
+
+.cta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; }
+.soon {
+  display: inline-block; background: var(--red); color: #fff; font-weight: 700;
+  padding: 12px 22px; border-radius: 14px; box-shadow: 0 5px 0 #9e1c18;
+  font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-size: 1.3em; letter-spacing: 0.03em;
+}
+.soon span { display: block; font-size: 0.62em; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.85; }
+.game .cta a { color: #fff; }
+
+/* Rodapé */
+.foot { padding: 34px 0 44px; text-align: center; color: var(--muted); font-size: 0.95em; }
+.foot img { width: 44px; height: 44px; display: block; margin: 0 auto 10px; }
+.foot p { margin: 4px 0; }
+
+@media (max-width: 720px) {
+  .studio { padding: 40px 0 30px; }
+  .game { padding: 30px 0 40px; }
+  .banner { border-radius: 14px; }
+  .game h2 { font-size: 1.9em; }
+  .shots { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+}
