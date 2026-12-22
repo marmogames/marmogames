@@ -69,13 +69,16 @@ body.home {
 }
 
 .cta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; }
-.soon {
+.play {
   display: inline-block; background: var(--red); color: #fff; font-weight: 700;
   padding: 12px 22px; border-radius: 14px; box-shadow: 0 5px 0 #9e1c18;
   font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-size: 1.3em; letter-spacing: 0.03em;
 }
-.soon span { display: block; font-size: 0.62em; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.85; }
+.play span { display: block; font-size: 0.62em; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.85; }
 .game .cta a { color: #fff; }
+.game .cta .play { text-decoration: none; }
+.play:hover, .play:focus-visible { background: #e8403a; }
+.play:active { transform: translateY(3px); box-shadow: 0 2px 0 #9e1c18; }
 
 /* Rodapé */
 .foot { padding: 34px 0 44px; text-align: center; color: var(--muted); font-size: 0.95em; }
