@@ -1,0 +1,133 @@
+@font-face { font-family: "Barlow Condensed"; src: url("fonts/BarlowCondensed-Bold.woff") format("woff"); font-weight: 700; font-display: swap; }
+:root { --green: #1d4a2e; --cream: #f1ead0; --teal: #37807f; --red: #d92b26; --ink: #23303a; --head: "Barlow Condensed", "Arial Narrow", sans-serif; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--cream); color: var(--ink); font: 18px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+html[data-lang="pt"] .en, html[data-lang="en"] .pt { display: none; }
+img { max-width: 100%; height: auto; }
+a { color: var(--green); }
+h1, h2, h3 { font-family: var(--head); font-weight: 700; line-height: 1.1; color: var(--green); margin: 0 0 16px; text-wrap: balance; }
+h1 { font-size: clamp(2rem, 5vw, 3rem); } h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); } h3 { font-size: 1.35rem; margin: 0; }
+p { margin: 0 0 16px; max-width: 62ch; }
+.lead { font-size: 1.15em; }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 22px; }
+section { padding: 64px 0; }
+.teal { background: var(--teal); color: #fff; }
+.teal h1, .teal h2, .teal a { color: #fff; }
+:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; border-radius: 6px; }
+.teal :focus-visible, .intro :focus-visible { outline-color: #ffd21f; }
+.skip { position: absolute; left: 12px; top: -80px; z-index: 2; padding: 12px 18px; background: var(--green); color: var(--cream); }
+.skip:focus { top: 12px; outline: 3px solid #ffd21f; outline-offset: -6px; }
+main:focus { outline: none; }
+
+/* Linha verde separando o cabeçalho: suave na largura toda, no verde cheio sob a página atual. */
+.top { border-bottom: 4px solid #a7b297; }
+.top .wrap { display: flex; align-items: center; gap: 24px; min-height: 72px; }
+.top a { text-decoration: none; }
+.brand { display: flex; align-items: center; gap: 10px; min-width: 44px; min-height: 44px; font: 700 1.5rem/1 var(--head); }
+.brand img { flex: none; }
+.top nav { display: flex; align-self: stretch; gap: 8px; margin: 0 0 -4px auto; font: 700 1.25rem/1 var(--head); }
+.top nav a { position: relative; display: flex; align-items: center; padding: 0 12px 4px; white-space: nowrap; }
+.top nav a::after { content: ""; position: absolute; left: 12px; right: 12px; bottom: 0; height: 4px; }
+@media (hover: hover) { .top nav a:hover::after { background: #64806a; } }
+.top nav a[aria-current]::after { background: var(--green); }
+.top nav a:focus-visible { outline-offset: -8px; }
+.langs { display: flex; align-items: center; gap: 2px; }
+.langs::before { content: ""; width: 2px; height: 26px; margin-right: 22px; background: #a7b297; }
+.langs button { min-width: 44px; min-height: 44px; border: 0; border-radius: 6px; background: none; color: var(--green); font: 700 1.05rem/1 var(--head); padding: 0 8px; cursor: pointer; touch-action: manipulation; }
+.langs button:hover, .langs button[aria-pressed="true"] { background: #d6d5bb; }
+
+.studio { text-align: center; padding: 72px 0; }
+.studio h1 { margin: 0; }
+.logo { display: block; width: min(560px, 88vw); height: auto; margin: 0 auto; overflow: visible; }
+/* Entrada: o quadrado do sagui surge e as letras deslizam até encaixar. */
+.mk { transform-box: fill-box; transform-origin: center; animation: mark 0.32s cubic-bezier(0.2, 0.9, 0.3, 1.15) both; }
+.lt { animation: slide 0.42s cubic-bezier(0.15, 0.85, 0.3, 1) both; animation-delay: calc(0.16s + var(--i) * 0.045s); }
+@keyframes mark { from { opacity: 0; transform: scale(0.7); } }
+@keyframes slide { from { opacity: 0; transform: translateX(900px); } 45% { opacity: 1; } }
+.seen .mk, .seen .lt { animation: none; }
+
+.feature { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 44px; align-items: center; }
+.cover img { display: block; border-radius: 20px; }
+.cta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; margin-top: 24px; }
+.center { justify-content: center; margin-top: 44px; }
+/* Selo oficial do Google Play: não mudar cores nem desenho. */
+.play { display: inline-block; border-radius: 8px; touch-action: manipulation; }
+.play img { width: 226px; height: auto; }
+
+.hero .wrap { display: grid; grid-template-columns: 1fr 320px; gap: 64px; align-items: center; }
+.title { display: block; width: 330px; margin-bottom: 26px; }
+.small { font-size: 0.9em; margin: 14px 0 0; }
+.small.center { text-align: center; margin: 14px auto 0; }
+.phone img { display: block; width: 100%; border: 8px solid #2b2b33; border-radius: 34px; background: #2b2b33; }
+.motion { display: block; min-height: 44px; margin: 10px auto 0; padding: 0 18px; border: 0; background: none; color: #fff; font: inherit; font-size: 0.93em; text-decoration: underline; cursor: pointer; }
+.motion[data-playing="true"] .run, .motion[data-playing="false"] .stop { display: none; }
+.facts { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.facts b { display: block; font: 700 2.7rem/1.1 var(--head); color: var(--red); }
+.shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.shots img { width: 100%; border-radius: 16px; border: 4px solid #2b2b33; }
+
+/* Sobre: a logo ampliada. O tronco creme corta o verde de ponta a ponta e o sagui sobe por ele. */
+.intro { padding: 0; background: var(--green); color: var(--cream); overflow: hidden; }
+.intro h1 { color: var(--cream); font-size: clamp(2.4rem, 5.4vw, 3.9rem); }
+.intro .wrap { display: grid; grid-template-columns: minmax(0, 1fr) 384px; gap: 40px; align-items: center; }
+.intro .lead { margin: 0; text-wrap: pretty; }
+.climb { display: block; width: 384px; height: 480px; }
+.likes { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 56px; align-items: center; }
+.big { font-size: 1.4em; line-height: 1.45; }
+.big strong { color: var(--green); }
+/* Mesma inclinação do tronco (5,3 graus). */
+.maker { background: linear-gradient(95.3deg, var(--green) calc(50% - 210px), #dcdabb calc(50% - 209px)); }
+.maker .wrap { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 110px; align-items: center; }
+.maker h2 { margin: 0; color: var(--cream); font-size: clamp(2.2rem, 5vw, 3.2rem); }
+.links { display: flex; flex-wrap: wrap; gap: 0 24px; margin: 0; }
+/* Entrada: o tronco cresce, o sagui sobe em três impulsos e pisca ao chegar. */
+.trunk { animation: grow 0.5s cubic-bezier(0.2, 0.8, 0.3, 1) both; }
+.monkey { animation: climb 1.35s 0.3s both; }
+.blink { opacity: 0; animation: blink 0.14s 2s steps(1) 2; }
+.say > * { animation: say 0.5s 0.1s cubic-bezier(0.15, 0.85, 0.3, 1) both; }
+.say > * + * { animation-delay: 0.22s; }
+@keyframes grow { from { transform: translate(-101px, 1100px); } }
+@keyframes climb {
+  0% { transform: translate(-96.7px, 1050px); animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1); }
+  32%, 40% { transform: translate(-53.4px, 580px); animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1); }
+  66%, 74% { transform: translate(-22.1px, 240px); animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1); }
+  100% { transform: none; }
+}
+@keyframes blink { 0% { opacity: 1; } 60% { opacity: 0; } }
+@keyframes say { from { opacity: 0; transform: translateX(48px); } }
+.foot { text-align: center; padding: 34px 0 40px; font-size: 0.93em; }
+.foot p { margin: 0 auto; }
+.foot a, .links a, .more { display: inline-block; padding: 10px 0; }
+
+@media (max-width: 800px) {
+  body { font-size: 17px; }
+  section { padding: 44px 0; }
+  .feature, .hero .wrap { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .phone { max-width: 280px; margin: 0 auto; }
+  .facts { grid-template-columns: 1fr 1fr; }
+  .shots { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .intro { background: linear-gradient(var(--green) 300px, var(--cream) 300px); color: var(--ink); }
+  .intro h1 { color: var(--green); }
+  .intro .wrap { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .climb { grid-row: 1; justify-self: center; width: 240px; height: 300px; }
+  .say { padding-top: 32px; }
+  .likes { grid-template-columns: minmax(0, 1fr); gap: 28px; padding-top: 0; }
+  .big { font-size: 1.25em; }
+  .maker { padding-top: 0; background: linear-gradient(var(--green) 92px, #dcdabb 92px); }
+  .maker .wrap { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .maker h2 { display: flex; align-items: center; height: 92px; }
+}
+@media (max-width: 560px) {
+  .top .wrap { gap: 6px; padding: 0 12px; }
+  .top nav { gap: 0; }
+  .langs::before { margin: 0 12px 0 4px; }
+  .top nav a { padding-left: 10px; padding-right: 10px; }
+  .top nav a::after { left: 10px; right: 10px; }
+  .brand { font-size: 0; gap: 0; }
+}
+@media (max-width: 359px) {
+  .langs button { min-width: 32px; padding: 0 5px; }
+  .top nav a { padding-left: 6px; padding-right: 6px; }
+  .top nav a::after { left: 6px; right: 6px; }
+}
+@media (prefers-reduced-motion: reduce) { .mk, .lt, .trunk, .monkey, .blink, .say > * { animation: none; } .motion { display: none; } }
