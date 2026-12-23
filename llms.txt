@@ -1,0 +1,21 @@
+# Marmo Games
+
+> Independent Brazilian studio making mobile games. First game: Slide as One, a free puzzle for Android released in December 2026.
+
+Slide as One: slide the red pieces on a grid. Pieces that end up touching stick together, the black block cuts them, and everything has to leave through the gate as one piece. 300 levels, 9 special blocks, no timers and no lives. Free, with ads. Available in Portuguese and English. Android only.
+
+## Pages
+
+- [Slide as One](https://marmogames.com/en/slide-as-one/): what the game is, with screenshots
+- [About the studio](https://marmogames.com/en/about/): who makes it and where the name comes from
+- [Privacy policy](https://marmogames.com/slide-as-one/privacy.html#en): what the game stores and what AdMob collects
+- [Google Play](https://play.google.com/store/apps/details?id=com.marmogames.slideasone): install the game
+
+## Português
+
+- [Slide as One](https://marmogames.com/slide-as-one/): página do jogo
+- [Sobre](https://marmogames.com/about/): quem faz a Marmo Games
+
+## Contact
+
+- contato@marmogames.com

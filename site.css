@@ -2,7 +2,6 @@
 :root { --green: #1d4a2e; --cream: #f1ead0; --teal: #37807f; --red: #d92b26; --ink: #23303a; --head: "Barlow Condensed", "Arial Narrow", sans-serif; }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--cream); color: var(--ink); font: 18px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-html[data-lang="pt"] .en, html[data-lang="en"] .pt { display: none; }
 img { max-width: 100%; height: auto; }
 a { color: var(--green); }
 h1, h2, h3 { font-family: var(--head); font-weight: 700; line-height: 1.1; color: var(--green); margin: 0 0 16px; text-wrap: balance; }
@@ -33,8 +32,8 @@ main:focus { outline: none; }
 .top nav a:focus-visible { outline-offset: -8px; }
 .langs { display: flex; align-items: center; gap: 2px; }
 .langs::before { content: ""; width: 2px; height: 26px; margin-right: 22px; background: #a7b297; }
-.langs button { min-width: 44px; min-height: 44px; border: 0; border-radius: 6px; background: none; color: var(--green); font: 700 1.05rem/1 var(--head); padding: 0 8px; cursor: pointer; touch-action: manipulation; }
-.langs button:hover, .langs button[aria-pressed="true"] { background: #d6d5bb; }
+.langs a { display: flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; border-radius: 6px; font: 700 1.05rem/1 var(--head); padding: 0 8px; touch-action: manipulation; }
+.langs a:hover, .langs a[aria-current] { background: #d6d5bb; }
 
 .studio { text-align: center; padding: 72px 0; }
 .studio h1 { margin: 0; }
@@ -126,7 +125,7 @@ main:focus { outline: none; }
   .brand { font-size: 0; gap: 0; }
 }
 @media (max-width: 359px) {
-  .langs button { min-width: 32px; padding: 0 5px; }
+  .langs a { min-width: 32px; padding: 0 5px; }
   .top nav a { padding-left: 6px; padding-right: 6px; }
   .top nav a::after { left: 6px; right: 6px; }
 }
