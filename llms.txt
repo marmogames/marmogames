@@ -19,3 +19,5 @@ Slide as One: slide the red pieces on a grid. Pieces that end up touching stick 
 ## Contact
 
 - contato@marmogames.com
+- [X](https://x.com/marmogames)
+- [TikTok](https://www.tiktok.com/@marmo.games)
